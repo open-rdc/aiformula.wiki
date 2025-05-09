@@ -1,11 +1,9 @@
 # JETSON AGX ORIN セットアップ
-JetPack5系については以下のリンクに従う．
-
-https://github.com/aiformula-support/aiformula/wiki/Orin-PC%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97
+JetPack5系についてはこの[リンク](https://github.com/aiformula-support/aiformula/wiki/Orin-PC%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)に従う．
 
 ---
 ## Ubuntu のインストール
-SDK Manager を用いて Ubuntu22.04 をインストールした．
+SDK Manager を用いて Ubuntu22.04 (JetPack6.2) をインストールした．
 
 ---
 ## JetPack のインストール
@@ -38,4 +36,19 @@ sudo apt install nvidia-jetpack
 echo "export PATH="/usr/local/cuda-11/bin:$PATH"" >> .bashrc
 echo "export LD_LIBRARY_PATH="/usr/local/cuda-11/lib64:$LD_LIBRARY_PATH"" >> .bashrc
 source ~/.bashrc
+```
+
+---
+## ZED_SDK のインストール
+- check version jetpack and download zed sdk URL: https://www.stereolabs.com/developers/release https://www.stereolabs.com/docs/get-started-with-zed-x/jetson-agx-devkit-setup
+
+- requirement zed package
+```
+sudo apt install zstd
+
+./ZED_SDK_Tegra_xxxxxxxxxxxxxxxxxxxx.run
+
+sudo dpkg -i stereolabs-zedx_X.X.X-YYYYYYYY-L4TZZ.Z_arm64.deb
+
+sudo systemctl restart zed_x_daemon
 ```
