@@ -2,9 +2,12 @@
 JetPack5系については以下のリンクに従う．
 
 https://github.com/aiformula-support/aiformula/wiki/Orin-PC%E3%81%AE%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97
+
+---
 ## Ubuntu のインストール
 SDK Manager を用いて Ubuntu22.04 をインストールした．
 
+---
 ## JetPack のインストール
 Jetpackはgpuを使用する際に必要となるパッケージ（GPU driver, CUDA, cuDnnなど）を一括で入れてくれる便利なパッケージ．docker上でGPUを使うことに限ればjetpackの中のパッケージすべては必要ないが，公式がjetpackの利用を推奨しているため，jetpackの導入をここに記載する．
 1. L4T のバージョンを確認
