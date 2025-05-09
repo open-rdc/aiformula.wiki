@@ -42,6 +42,8 @@ source ~/.bashrc
 ## ZED_SDK のインストール
 - check version jetpack and download zed sdk URL: https://www.stereolabs.com/developers/release https://www.stereolabs.com/docs/get-started-with-zed-x/jetson-agx-devkit-setup
 
+- dpkg URL: https://www.stereolabs.com/en-jp/developers/drivers
+
 - requirement zed package
 ```
 sudo apt install zstd
