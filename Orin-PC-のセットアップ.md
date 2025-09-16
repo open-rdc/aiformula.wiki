@@ -33,8 +33,8 @@ sudo apt install nvidia-jetpack
 ```
 4. これで各パッケージは使えるが,デフォルトではnvccへのパスが通っていないことが多い.nvcc -vを実行して'command not found`と出た場合は以下を~/.bashrcに追記
 ```
-echo "export PATH="/usr/local/cuda-11/bin:$PATH"" >> .bashrc
-echo "export LD_LIBRARY_PATH="/usr/local/cuda-11/lib64:$LD_LIBRARY_PATH"" >> .bashrc
+echo "export PATH="/usr/local/cuda-12/bin:$PATH"" >> .bashrc
+echo "export LD_LIBRARY_PATH="/usr/local/cuda-12/lib64:$LD_LIBRARY_PATH"" >> .bashrc
 source ~/.bashrc
 ```
 
